@@ -1,0 +1,23 @@
+# Local-only material: archives, course handouts, old versions, dependency sources
+/_local/
+
+# Datasets too large for git (see satellite-change-detection/README.md)
+/satellite-change-detection/data/
+/satellite-change-detection/output/
+
+# Build output
+build/
+bin/
+/stereo-matching-sgm/sgm
+*.o
+
+# Editors, notebooks, OS
+.vscode/
+.ipynb_checkpoints/
+.~lock*
+__pycache__/
+.DS_Store
+
+# Files the ICP program writes to the working directory
+/point-cloud-registration-icp/transformation.txt
+/point-cloud-registration-icp/merged_registered_cloud.ply
